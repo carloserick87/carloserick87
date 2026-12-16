@@ -55,8 +55,8 @@ and performance optimization.
      <img src="https://github.com/lecepin/rust-logo/raw/main/images/1659961579952.png" alt="Rust logo" width="38">&nbsp; &nbsp; &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Rust logo" width="38">&nbsp;
      <br/><br/>
-     <img src="https://icongr.am/devicon/nodejs-original.svg?size=128&color=currentColor" alt="Node.js logo" width="38">&nbsp; &nbsp;
-     <img src="https://icongr.am/devicon/webpack-original.svg?size=128&color=currentColor" alt="Webpack logo" width="38">&nbsp; &nbsp;
+     <img src="https://img.icons8.com/fluency/48/node-js.png" alt="Node.js logo" width="38">&nbsp; &nbsp;
+     <img src="https://img.icons8.com/color/48/webpack.png" alt="Webpack logo" width="38">&nbsp; &nbsp;
      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwindcss logo" width="38">&nbsp; &nbsp;
      <img src="https://github.com/user-attachments/assets/2d38edf3-3805-432d-9a07-3d812c3dec31" alt="Wordpress logo" width="38">&nbsp; &nbsp;
      <img src="https://img.icons8.com/?size=100&id=8gWOBXY72Osj&format=png&color=000000" alt="CLI logo" width="38">&nbsp; &nbsp;
